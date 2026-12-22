@@ -1,0 +1,8 @@
+{"title": "Why do volcanoes erupt?", "duration": 10, "fps": 30, "width": 1920, "height": 1080, "bpm": 96, "key": "D",
+ "captions": [
+  {"in": 0, "out": 2.4, "heading": ["Why do", "volcanoes", "erupt?"], "size": 126},
+  {"in": 2.8, "out": 5.8, "heading": "Pressure builds.", "body": ["Melted rock rises,", "full of trapped gas."]},
+  {"in": 6.5, "out": 10, "heading": "Then it blows.", "color": "#FFFDF6", "dot_color": "#FFC42E", "body": ["The gas bursts out,", "like a shaken bottle."]}],
+ "sections": [{"t": 0, "mood": "question"}, {"t": 2.5, "mood": "tense"}, {"t": 6.1, "mood": "burst"}],
+ "beds": [{"kind": "waves", "from": 0, "to": 4, "db": -30}, {"kind": "rumble", "from": 2.8, "to": 10, "db": -22}, {"kind": "fire", "from": 6.1, "to": 10, "db": -25}],
+ "sfx": [{"kind": "whoosh", "t": 2.7, "db": -20}, {"kind": "boom", "t": 6.08, "db": -5}, {"kind": "whoosh", "t": 6.4, "db": -20}]}

@@ -1,0 +1,8 @@
+{"title": "WORKING TITLE", "duration": 10, "fps": 30, "width": 1920, "height": 1080, "bpm": 96, "key": "D",
+ "captions": [
+  {"in": 0, "out": 2.4, "heading": ["Opening", "question?"], "size": 130},
+  {"in": 2.8, "out": 6.2, "heading": "One idea.", "body": ["A short plain sentence,", "split into two lines."]},
+  {"in": 6.8, "out": 10, "heading": "The payoff.", "body": ["What it means."]}],
+ "sections": [{"t": 0, "mood": "question"}, {"t": 2.5, "mood": "rise"}, {"t": 6.5, "mood": "end"}],
+ "beds": [{"kind": "waves", "from": 0, "to": 10, "db": -30}],
+ "sfx": [{"kind": "whoosh", "t": 2.7, "db": -20}, {"kind": "whoosh", "t": 6.6, "db": -20}]}
